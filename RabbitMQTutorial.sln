@@ -1,0 +1,98 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "01.HelloWorld.Producer", "01.HelloWorld\Producer\Producer.csproj", "{A1234567-B123-C123-D123-E12345678901}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "01.HelloWorld.Consumer", "01.HelloWorld\Consumer\Consumer.csproj", "{A1234567-B123-C123-D123-E12345678902}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "02.WorkQueues.Producer", "02.WorkQueues\Producer\Producer.csproj", "{A1234567-B123-C123-D123-E12345678903}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "02.WorkQueues.Worker", "02.WorkQueues\Worker\Worker.csproj", "{A1234567-B123-C123-D123-E12345678904}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "03.PublishSubscribe.Publisher", "03.PublishSubscribe\Publisher\Publisher.csproj", "{A1234567-B123-C123-D123-E12345678905}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "03.PublishSubscribe.Subscriber", "03.PublishSubscribe\Subscriber\Subscriber.csproj", "{A1234567-B123-C123-D123-E12345678906}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "04.Routing.Sender", "04.Routing\Sender\Sender.csproj", "{A1234567-B123-C123-D123-E12345678907}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "04.Routing.Receiver", "04.Routing\Receiver\Receiver.csproj", "{A1234567-B123-C123-D123-E12345678908}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "05.Topics.Publisher", "05.Topics\Publisher\Publisher.csproj", "{A1234567-B123-C123-D123-E12345678909}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "05.Topics.Subscriber", "05.Topics\Subscriber\Subscriber.csproj", "{A1234567-B123-C123-D123-E12345678910}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "06.ECommerce.OrderService", "06.ECommerce\OrderService\OrderService.csproj", "{A1234567-B123-C123-D123-E12345678911}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "06.ECommerce.PaymentService", "06.ECommerce\PaymentService\PaymentService.csproj", "{A1234567-B123-C123-D123-E12345678912}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "06.ECommerce.NotificationService", "06.ECommerce\NotificationService\NotificationService.csproj", "{A1234567-B123-C123-D123-E12345678913}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shared", "Shared\Shared.csproj", "{A1234567-B123-C123-D123-E12345678914}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1234567-B123-C123-D123-E12345678901}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678901}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678901}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678901}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678902}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678902}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678902}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678902}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678903}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678903}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678903}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678903}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678904}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678904}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678904}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678904}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678905}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678905}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678905}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678905}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678906}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678906}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678906}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678906}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678907}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678907}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678907}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678907}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678908}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678908}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678908}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678908}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678909}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678909}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678909}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678909}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678910}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678910}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678910}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678910}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678911}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678911}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678911}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678911}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678912}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678912}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678912}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678912}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678913}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678913}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678913}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678913}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678914}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678914}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1234567-B123-C123-D123-E12345678914}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1234567-B123-C123-D123-E12345678914}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
+
+

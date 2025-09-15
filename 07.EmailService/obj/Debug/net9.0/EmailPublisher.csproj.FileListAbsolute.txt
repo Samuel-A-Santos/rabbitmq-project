@@ -1,0 +1,5 @@
+/Users/samuelaessandro/rabbitmq-project/07.EmailService/obj/Debug/net9.0/EmailPublisher.csproj.AssemblyReference.cache
+/Users/samuelaessandro/rabbitmq-project/07.EmailService/obj/Debug/net9.0/EmailPublisher.GeneratedMSBuildEditorConfig.editorconfig
+/Users/samuelaessandro/rabbitmq-project/07.EmailService/obj/Debug/net9.0/EmailPublisher.AssemblyInfoInputs.cache
+/Users/samuelaessandro/rabbitmq-project/07.EmailService/obj/Debug/net9.0/EmailPublisher.AssemblyInfo.cs
+/Users/samuelaessandro/rabbitmq-project/07.EmailService/obj/Debug/net9.0/EmailPublisher.csproj.CoreCompileInputs.cache
